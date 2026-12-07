@@ -1,4 +1,4 @@
-FROM alpine:3.24.4
+FROM alpine:3.25.0
 
 # Set up base image
 RUN apk add --no-cache bash openssh openssh-sftp-server && \
